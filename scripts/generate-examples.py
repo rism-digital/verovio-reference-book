@@ -99,7 +99,7 @@ if __name__ == "__main__":
             url: str = ""
             if example.get("test-suite"):
                 test_file = example["test-suite"]
-                url = f"https://raw.githubusercontent.com/rism-digital/verovio.org/gh-pages/_tests/{test_file}"
+                url = f"https://raw.githubusercontent.com/rism-digital/verovio-test-suite/main/{test_file}"
             elif example.get("url"):
                 url = example["url"]
                 test_file = example["name"]
