@@ -46,6 +46,8 @@ clang-format -style=file -i some-directory/some-file.cpp
 
 The `-style=file` option instructs clang-format to search for the .clang-format configuration file (recursively in some parent directory). The `-i` option is used to alter the file "in-place". If you don't give the `-i` option, a fomatted copy of the file will be sent to standard output.
 
+The `clang-format` must not be applied to `src/hum/*.cpp` and `include/hum/*.h` and `include/win32/*.h`.
+
 ### Includes and forward declarations
 
 Includes in the header files must list first the system includes followed by the Verovio includes, if any, and then the includes for the libraries included in Verovio. All includes have to be ordered alphabetically:
